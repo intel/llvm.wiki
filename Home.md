@@ -1,1 +1,1 @@
-Welcome to the llvm wiki!
+[SYCL upstreaming working group meeting notes](https://github.com/intel/llvm/wiki/SYCL-upstreaming-working-group-meeting-notes)
