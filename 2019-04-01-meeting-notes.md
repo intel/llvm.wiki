@@ -3,3 +3,4 @@ Opens:
 
 Agenda:
 - Overview of the changes recently uploaded by Intel (https://github.com/intel/llvm/pull/48)
+- Review upsteam plan (https://github.com/intel/llvm/issues/49)
