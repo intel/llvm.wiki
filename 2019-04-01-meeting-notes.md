@@ -33,7 +33,7 @@ Other
 
 Can we have separate wiki page or github issue with a table tracking upstream patches status?
 To keep track of upstreamed patches and what features are supported in llvm.org
-@bader to create wiki page.
+@bader to create wiki page: [SYCL patches upstream status](https://github.com/intel/llvm/wiki/SYCL-patches-upstream-status).
 
 **Anastasia**: Mark patches with a tag - something like "[SYCL]". Start documentation page in clang with SYCL features supported by clang.
 
