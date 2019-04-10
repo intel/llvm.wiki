@@ -2,4 +2,5 @@
 
 1. [2019-03-04 meeting notes](2019-03-04-meeting-notes)
 1. [2019-03-18 meeting notes](2019-03-18-meeting-notes)
-1. [2019-04-01 agenda](2019-04-01-meeting-notes)
+1. [2019-04-01 meeting notes](2019-04-01-meeting-notes)
+1. [2019-04-15 agenda](2019-04-15-meeting-notes)
