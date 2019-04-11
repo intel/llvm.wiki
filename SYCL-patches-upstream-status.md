@@ -36,38 +36,38 @@ To get a new entries for this tables, just update the date for `--before="09-Apr
 | [f037419866a](https://github.com/intel/llvm/commit/f037419866a39f4daca64455c21b4958a44ae16c) | Podchishchaeva, Mariya | [SYCL] Add initialization captured lambda variables of built-in types. | TBD | |
 | [a11308ac24c](https://github.com/intel/llvm/commit/a11308ac24c669e40af906ed2eafa98cb8e5f1e9) | Bobrovsky, Konstantin S | [SYCL] SYCL integration header emission by device compiler | TBD | |
 | [76bcf3cc531](https://github.com/intel/llvm/commit/76bcf3cc531db694c736a6d732f812b43044fb6c) | Toguchi, Michael D | [SYCL] Enable support for generating LLVM-BC with spir target | TBD | |
-| [f7d0f61098e](https://github.com/intel/llvm/commit/f7d0f61098e13826e4784e2291026351e7572b7d) | Vladimir Lazarev | [SYCL] add include/sycl_wrappers header search directory for sycl device target compilations | TBD | |
-| [5a3040d16fd](https://github.com/intel/llvm/commit/5a3040d16fd5f7df5c7de9a814f86fbf1a1144ef) | Vladimir Lazarev | [SYCL] Implement kernel name type to name mapping in the integration header | TBD | |
+| [f7d0f61098e](https://github.com/intel/llvm/commit/f7d0f61098e13826e4784e2291026351e7572b7d) | Toguchi, Michael D | [SYCL] add include/sycl_wrappers header search directory for sycl device target compilations | TBD | |
+| [5a3040d16fd](https://github.com/intel/llvm/commit/5a3040d16fd5f7df5c7de9a814f86fbf1a1144ef) |Bobrovsky, Konstantin S | [SYCL] Implement kernel name type to name mapping in the integration header | TBD | |
 | [effac359c41](https://github.com/intel/llvm/commit/effac359c41eec8607b50e75cd1c8464ccb2c79f) | Vladimir Lazarev | [SYCL] Update integration header format to match SYCL static library compilation flow. | TBD | |
-| [c2785431004](https://github.com/intel/llvm/commit/c27854310048c83a9f3edb60076e595f142f3f82) | Vladimir Lazarev | [SYCL] Implement SYCL address-space rules. | TBD | |
-| [dd5ff0a9058](https://github.com/intel/llvm/commit/dd5ff0a905835821c77baba91bc06ca5a2b8e80d) | Vladimir Lazarev | [SYCL] Add ASFixer pass. | TBD | |
-| [51c2fd80989](https://github.com/intel/llvm/commit/51c2fd80989772024bf79735f2fb21a953002846) | Vladimir Lazarev | [SYCL] Add __set_range call for accessor class | TBD | |
-| [33ff936ed64](https://github.com/intel/llvm/commit/33ff936ed649e22fb2075433a9ed7a105ef40e72) | Vladimir Lazarev | [SYCL] Cumulative patch | TBD | |
-| [08b20c157ce](https://github.com/intel/llvm/commit/08b20c157ce6196f22906039859f6d70da11da4c) | Vladimir Lazarev | [SYCL] Implement virtual-table prohibit in SYCL device code. | TBD | |
-| [ee585e92902](https://github.com/intel/llvm/commit/ee585e929022791c43275bc952f67a2c5afecc04) | Vladimir Lazarev | [SYCL] Add support for -fsycl -fsycl-targets and -Xsycl-target. | TBD | |
-| [4e8c5b0945b](https://github.com/intel/llvm/commit/4e8c5b0945bce8c91a8a5495b0453a86d3d9a982) | Vladimir Lazarev | [SYCL] Fix integration header generator to handle anonymous namespace. | TBD | |
-| [1fface95dfc](https://github.com/intel/llvm/commit/1fface95dfc4ae695163baa6abb0f1b1e802371b) | Vladimir Lazarev | [SYCL] Tweak v-table suppress patch to work with virtual host calls | TBD | |
-| [5e3005cc869](https://github.com/intel/llvm/commit/5e3005cc869ecdb5c48e3fa518e2d2bb17036d56) | Vladimir Lazarev | [SYCL] do not add -emit-reg-funcs=0 for offload-wrapper | TBD | |
-| [d37cadccbc5](https://github.com/intel/llvm/commit/d37cadccbc5f01cd8b7cc9e24e7767b5ce83cdb5) | Vladimir Lazarev | [SYCL] break out offload-wrapper step to allow usage for all sycl devices. | TBD | |
-| [d97c89d7eda](https://github.com/intel/llvm/commit/d97c89d7eda58b195aed3763c66cb00d6684ed92) | Vladimir Lazarev | [SYCL] Remove noinline attribute from SPIRV | TBD | |
+| [c2785431004](https://github.com/intel/llvm/commit/c27854310048c83a9f3edb60076e595f142f3f82) | Keane, Erich | [SYCL] Implement SYCL address-space rules. | TBD | |
+| [dd5ff0a9058](https://github.com/intel/llvm/commit/dd5ff0a905835821c77baba91bc06ca5a2b8e80d) | Podchishchaeva, Mariya | [SYCL] Add ASFixer pass. | TBD | |
+| [51c2fd80989](https://github.com/intel/llvm/commit/51c2fd80989772024bf79735f2fb21a953002846) | Voronov, Alexey | [SYCL] Add __set_range call for accessor class | TBD | |
+| [33ff936ed64](https://github.com/intel/llvm/commit/33ff936ed649e22fb2075433a9ed7a105ef40e72) | Bobrovsky, Konstantin S | [SYCL] Cumulative patch | TBD | |
+| [08b20c157ce](https://github.com/intel/llvm/commit/08b20c157ce6196f22906039859f6d70da11da4c) | Keane, Erich | [SYCL] Implement virtual-table prohibit in SYCL device code. | TBD | |
+| [ee585e92902](https://github.com/intel/llvm/commit/ee585e929022791c43275bc952f67a2c5afecc04) | Toguchi, Michael D | [SYCL] Add support for -fsycl -fsycl-targets and -Xsycl-target. | TBD | |
+| [4e8c5b0945b](https://github.com/intel/llvm/commit/4e8c5b0945bce8c91a8a5495b0453a86d3d9a982) | Bobrovsky, Konstantin S | [SYCL] Fix integration header generator to handle anonymous namespace. | TBD | |
+| [1fface95dfc](https://github.com/intel/llvm/commit/1fface95dfc4ae695163baa6abb0f1b1e802371b) | Keane, Erich | [SYCL] Tweak v-table suppress patch to work with virtual host calls | TBD | |
+| [5e3005cc869](https://github.com/intel/llvm/commit/5e3005cc869ecdb5c48e3fa518e2d2bb17036d56) | Toguchi, Michael D | [SYCL] do not add -emit-reg-funcs=0 for offload-wrapper | TBD | |
+| [d37cadccbc5](https://github.com/intel/llvm/commit/d37cadccbc5f01cd8b7cc9e24e7767b5ce83cdb5) | Toguchi, Michael D | [SYCL] break out offload-wrapper step to allow usage for all sycl devices. | TBD | |
+| [d97c89d7eda](https://github.com/intel/llvm/commit/d97c89d7eda58b195aed3763c66cb00d6684ed92) | Semenov, Sergey | [SYCL] Remove noinline attribute from SPIRV | TBD | |
 | [58a7b249921](https://github.com/intel/llvm/commit/58a7b249921f8e32abe81b8c47da0cb807813f03) | Vladimir Lazarev | [SYCL] Use kernel types with the global namespace specifier. | TBD | |
-| [eae0f80c6d9](https://github.com/intel/llvm/commit/eae0f80c6d900a4ad88ca682fe96d416a76b1144) | Vladimir Lazarev | [SYCL] Add missing includes in SYCL stubs for C++ standard headers. | TBD | |
-| [1c93c84add1](https://github.com/intel/llvm/commit/1c93c84add1d00e7cf060553e105b8b19a1ffe61) | Vladimir Lazarev | [SYCL] Support structures as kernel parameters (compiler part). | TBD | |
-| [4095f94f70f](https://github.com/intel/llvm/commit/4095f94f70fbba3489a0a40c3929f20aaa78bb13) | Vladimir Lazarev | [SYCL] Support functors as SYCL kernels (compiler part). | TBD | |
-| [3ca000ad321](https://github.com/intel/llvm/commit/3ca000ad321377072f720f385c203c53b259bc4c) | Vladimir Lazarev | [SYCL] Improve SYCL API class matching. | TBD | |
-| [0bab53d9323](https://github.com/intel/llvm/commit/0bab53d93230a6838e6a07531bb9798eecf30a60) | Vladimir Lazarev | [SYCL] Refactor kernel object type fields traversal. | TBD | |
-| [0a83bced310](https://github.com/intel/llvm/commit/0a83bced3109e4f0129131f74397cd29b53464bd) | Vladimir Lazarev | [SYCL] Some refactoring of integration header and fix one test | TBD | |
-| [e2b3b46d499](https://github.com/intel/llvm/commit/e2b3b46d49925e3f8ac5d314a637afcc9e493a4f) | Vladimir Lazarev | [SYCL] Run DCE + GDCE instead of DSE. | TBD | |
-| [4609257fb3c](https://github.com/intel/llvm/commit/4609257fb3ca36e210c6c93f531552bec9305705) | Vladimir Lazarev | [SYCL] Initialize the offset of the accessor class | TBD | |
-| [e1c447a069c](https://github.com/intel/llvm/commit/e1c447a069c22a58187c52ce64e6828874d1280d) | Vladimir Lazarev | [SYCL] Add SYCL diagnostics for device side code. | TBD | |
-| [adddf4ed659](https://github.com/intel/llvm/commit/adddf4ed65929c059c96b12c9acdeb51374402ed) | Vladimir Lazarev | [SYCL] Ignore inline assembler in host code. | TBD | |
-| [71d613946ed](https://github.com/intel/llvm/commit/71d613946ed3eec425bd876278c7d593dbf29996) | Vladimir Lazarev | [SYCL] Remove external dependencies from CodeGenSYCL tests. | TBD | |
-| [2260ff1ea61](https://github.com/intel/llvm/commit/2260ff1ea61329baf4b4d28553685ade64990122) | Vladimir Lazarev | [SYCL] Added a new CLANG pass that adapts the names of OclCXX classes and funcs for translation to SPIRV. | TBD | |
-| [19e51686542](https://github.com/intel/llvm/commit/19e51686542f66ca80be665ef2239920822e8435) | Vladimir Lazarev | [SYCL] Revert "[OpenCL] Enable address spaces for references in C++" | TBD | |
-| [6ca8af6656b](https://github.com/intel/llvm/commit/6ca8af6656ba9468ad3110107d4fca1bd2f549a3) | Vladimir Lazarev | [SYCL] Allow pre-declared C++ classes to be used without being defined | TBD | |
+| [eae0f80c6d9](https://github.com/intel/llvm/commit/eae0f80c6d900a4ad88ca682fe96d416a76b1144) | Bader, Alexey | [SYCL] Add missing includes in SYCL stubs for C++ standard headers. | TBD | |
+| [1c93c84add1](https://github.com/intel/llvm/commit/1c93c84add1d00e7cf060553e105b8b19a1ffe61) | Bobrovsky, Konstantin S | [SYCL] Support structures as kernel parameters (compiler part). | TBD | |
+| [4095f94f70f](https://github.com/intel/llvm/commit/4095f94f70fbba3489a0a40c3929f20aaa78bb13) | Bobrovsky, Konstantin S | [SYCL] Support functors as SYCL kernels (compiler part). | TBD | |
+| [3ca000ad321](https://github.com/intel/llvm/commit/3ca000ad321377072f720f385c203c53b259bc4c) | Bobrovsky, Konstantin S | [SYCL] Improve SYCL API class matching. | TBD | |
+| [0bab53d9323](https://github.com/intel/llvm/commit/0bab53d93230a6838e6a07531bb9798eecf30a60) | Bobrovsky, Konstantin S | [SYCL] Refactor kernel object type fields traversal. | TBD | |
+| [0a83bced310](https://github.com/intel/llvm/commit/0a83bced3109e4f0129131f74397cd29b53464bd) | Bobrovsky, Konstantin S | [SYCL] Some refactoring of integration header and fix one test | TBD | |
+| [e2b3b46d499](https://github.com/intel/llvm/commit/e2b3b46d49925e3f8ac5d314a637afcc9e493a4f) | Romanov, Vlad | [SYCL] Run DCE + GDCE instead of DSE. | TBD | |
+| [4609257fb3c](https://github.com/intel/llvm/commit/4609257fb3ca36e210c6c93f531552bec9305705) | Bobrovsky, Konstantin S | [SYCL] Initialize the offset of the accessor class | TBD | |
+| [e1c447a069c](https://github.com/intel/llvm/commit/e1c447a069c22a58187c52ce64e6828874d1280d) | Blower, Melanie | [SYCL] Add SYCL diagnostics for device side code. | TBD | |
+| [adddf4ed659](https://github.com/intel/llvm/commit/adddf4ed65929c059c96b12c9acdeb51374402ed) | Romanov, Vlad | [SYCL] Ignore inline assembler in host code. | TBD | |
+| [71d613946ed](https://github.com/intel/llvm/commit/71d613946ed3eec425bd876278c7d593dbf29996) | Bader, Alexey | [SYCL] Remove external dependencies from CodeGenSYCL tests. | TBD | |
+| [2260ff1ea61](https://github.com/intel/llvm/commit/2260ff1ea61329baf4b4d28553685ade64990122) | Klochkov, Vyacheslav N | [SYCL] Added a new CLANG pass that adapts the names of OclCXX classes and funcs for translation to SPIRV. | TBD | |
+| [19e51686542](https://github.com/intel/llvm/commit/19e51686542f66ca80be665ef2239920822e8435) | Romanov, Vlad | [SYCL] Revert "[OpenCL] Enable address spaces for references in C++" | TBD | |
+| [6ca8af6656b](https://github.com/intel/llvm/commit/6ca8af6656ba9468ad3110107d4fca1bd2f549a3) | Klochkov, Vyacheslav N | [SYCL] Allow pre-declared C++ classes to be used without being defined | TBD | |
 | [9be56d571e4](https://github.com/intel/llvm/commit/9be56d571e4f7bd4a2ea5fc4a379acd566c8de38) | Vladimir Lazarev | [SYCL] Add component name to install targets of offload tools. | TBD | |
-| [5c727bbaeeb](https://github.com/intel/llvm/commit/5c727bbaeeb1e8be918e1ecb8a977554d3de94fc) | Vladimir Lazarev | [SYCL] Fix double definition of default values for template parameters. | TBD | |
-| [ed3568d6aa3](https://github.com/intel/llvm/commit/ed3568d6aa39207d9fffc27a7b9a0a246589dc9b) | Vladimir Lazarev | [SYCL] Add support ahead of time compilation support via separate compilation | TBD | |
+| [5c727bbaeeb](https://github.com/intel/llvm/commit/5c727bbaeeb1e8be918e1ecb8a977554d3de94fc) | Voronov, Alexey | [SYCL] Fix double definition of default values for template parameters. | TBD | |
+| [ed3568d6aa3](https://github.com/intel/llvm/commit/ed3568d6aa39207d9fffc27a7b9a0a246589dc9b) | Toguchi, Michael D | [SYCL] Add support ahead of time compilation support via separate compilation | TBD | |
 | [8963347eae8](https://github.com/intel/llvm/commit/8963347eae874bd14bfded0f4408d33ffe20be25) | Maksimova, Viktoria | [SYCL] Use mangled identifiers for SYCL kernel names | TBD | |
 | [6adb425ca6c](https://github.com/intel/llvm/commit/6adb425ca6ca5b55ad096562bab845f7ba7c47e4) | Vladimir Lazarev | [SYCL] Temporarily XFAIL failing tests. | TBD | |
 | [a36d83abd47](https://github.com/intel/llvm/commit/a36d83abd47b00bccf2fb301a5dfbccd3e29eb00) | Vladimir Lazarev | [SYCL] Fixed issues found by static code analysis. | TBD | |
