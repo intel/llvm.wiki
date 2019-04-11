@@ -14,28 +14,28 @@ To get a new entries for this tables, just update the date for `--before="09-Apr
 | Commit hash | Author/Owner | Subject | Status | Comments |
 | ----------- | ------ | ------- | ------ | -------- |
 | [1e0b4966ba9](https://github.com/intel/llvm/commit/1e0b4966ba9a3a8d2dad5615c5baca8bf70e8284) | Vladimir Lazarev | Added documentation. | ✔️ | Added documentation is specific to GitHub project and not applicable for up-streaming to llvm.org. |
-| [f509e63e64d](https://github.com/intel/llvm/commit/f509e63e64d9b7234ee006c273033696f5175541) | Vladimir Lazarev | [SYCL] Add SYCL device compilation flow. | In progress | Partially up-streamed with https://reviews.llvm.org/rL354773. Clang driver `--sycl` option is not up-streamed. |
-| [03354a29868](https://github.com/intel/llvm/commit/03354a29868b79a30e6fb2c8311bb409a8cc2346) | Vladimir Lazarev | [SYCL] Add SYCL Kernel entry point generation. | TBD | |
-| [1e60aa69cc1](https://github.com/intel/llvm/commit/1e60aa69cc14cd28e13dab0e92aea512582818ac) | Vladimir Lazarev | [SYCL][NFC] Added SPIRSYCLDevice target. | TBD | |
-| [f1a7138c3ef](https://github.com/intel/llvm/commit/f1a7138c3efae93e1843bbddf7ed0cabbab33c93) | Vladimir Lazarev | [SYCL] Emit OpenCL/SPIR metadata and calling convention for SYCL device code. | TBD | |
-| [9a282fb1d5d](https://github.com/intel/llvm/commit/9a282fb1d5d165735c1dd2b0e457d004ecbbd29d) | Vladimir Lazarev | [SYCL] Added Implicit LValueToRValue cast to lambda () operator arguments | TBD | |
-| [f29e1cd65c2](https://github.com/intel/llvm/commit/f29e1cd65c27429deab78d9bd76e792ad89e6569) | Vladimir Lazarev | [SYCL] Make SYCL device compiler less dependent on SYCL accessor class implementation. | TBD | |
-| [2f8d0801878](https://github.com/intel/llvm/commit/2f8d0801878db2a3db4e891b03a72036de85b449) | Vladimir Lazarev | [SYCL] Emit SPIR-V specific OpenCL C++ metadata. | TBD | |
-| [fa1ff0a84a6](https://github.com/intel/llvm/commit/fa1ff0a84a6843341e7b53420d1f0bd71a1928cc) | Vladimir Lazarev | [SYCL] Add SYCL device code attribute to clang. | In progress | https://reviews.llvm.org/D60455 |
-| [e8025185829](https://github.com/intel/llvm/commit/e8025185829718e840c8e06bc25e1d8c06ed5618) | Vladimir Lazarev | [SPIR-V] Enable SPIR-V format emitter in clang. | TBD | |
-| [f1d20ee2094](https://github.com/intel/llvm/commit/f1d20ee209450aea8c0a382e8312ffa0932d7003) | Vladimir Lazarev | [SYCL] Add SYCL kernel attribute to clang. | In progress | https://reviews.llvm.org/D60455 |
-| [120b4b509d7](https://github.com/intel/llvm/commit/120b4b509d758e27c17111eaa0398b4cecf7575a) | Vladimir Lazarev |  [NFC][SYCL] Refactor kernel wrapper generation. | TBD | |
-| [d35c08f8c89](https://github.com/intel/llvm/commit/d35c08f8c8907a9f0243112215c39ebce2acd335) | Vladimir Lazarev | [SYCL] Add C++ standard header wrappers for sycl device compilation. | TBD | |
-| [70774e80158](https://github.com/intel/llvm/commit/70774e8015800f04eeb09d23e59f47ae5743b50a) | Vladimir Lazarev | [SYCL] Disable dereferenceable attribute for SPIRV emitted from SYCL 1.2.1. | TBD | |
-| [94c1d5662cf](https://github.com/intel/llvm/commit/94c1d5662cf7d7ed1137c8d1567ffa43d7144c0c) | Vladimir Lazarev | [SYCL] Don't add SYCL stream class to kernel arguments list. | TBD | |
-| [9e3fcc97fbb](https://github.com/intel/llvm/commit/9e3fcc97fbbc7dff14b9809db6c87864cfcc8f15) | Vladimir Lazarev | [SYCL] Set address space to accessors-related kernel arguments in accordance with accessors targets. | TBD | |
-| [124a88ac597](https://github.com/intel/llvm/commit/124a88ac597b2a1151ec62b835c53e01bfa56b1f) | Vladimir Lazarev | [SYCL] Mark functions that the kernels call with SYCL device attribute. | TBD | |
-| [2ad1d2018e7](https://github.com/intel/llvm/commit/2ad1d2018e73c4714bb8daa1a0d77598375035b2) | Vladimir Lazarev | [SYCL] Add check that accessor class declared in cl::sycl namespace. | TBD | |
-| [b7a122b0c01](https://github.com/intel/llvm/commit/b7a122b0c017e38a41bf16d7edda9d1e5f8ab30c) | Vladimir Lazarev | [SYCL] Remove struct and class keywords from kernel names | TBD | |
-| [bab1e6a6029](https://github.com/intel/llvm/commit/bab1e6a6029f73dadbe472c2fdd541a8508798c1) | Vladimir Lazarev | [NFC][SYCL] Minor refactoring/fixes. | TBD | |
-| [f037419866a](https://github.com/intel/llvm/commit/f037419866a39f4daca64455c21b4958a44ae16c) | Vladimir Lazarev | [SYCL] Add initialization captured lambda variables of built-in types. | TBD | |
-| [a11308ac24c](https://github.com/intel/llvm/commit/a11308ac24c669e40af906ed2eafa98cb8e5f1e9) | Vladimir Lazarev | [SYCL] SYCL integration header emission by device compiler | TBD | |
-| [76bcf3cc531](https://github.com/intel/llvm/commit/76bcf3cc531db694c736a6d732f812b43044fb6c) | Vladimir Lazarev | [SYCL] Enable support for generating LLVM-BC with spir target | TBD | |
+| [f509e63e64d](https://github.com/intel/llvm/commit/f509e63e64d9b7234ee006c273033696f5175541) | Podchishchaeva, Mariya | [SYCL] Add SYCL device compilation flow. | In progress | Partially up-streamed with https://reviews.llvm.org/rL354773. Clang driver `--sycl` option is not up-streamed. |
+| [03354a29868](https://github.com/intel/llvm/commit/03354a29868b79a30e6fb2c8311bb409a8cc2346) | Podchishchaeva, Mariya | [SYCL] Add SYCL Kernel entry point generation. | TBD | |
+| [1e60aa69cc1](https://github.com/intel/llvm/commit/1e60aa69cc14cd28e13dab0e92aea512582818ac) | Podchishchaeva, Mariya | [SYCL][NFC] Added SPIRSYCLDevice target. | TBD | |
+| [f1a7138c3ef](https://github.com/intel/llvm/commit/f1a7138c3efae93e1843bbddf7ed0cabbab33c93) | Podchishchaeva, Mariya | [SYCL] Emit OpenCL/SPIR metadata and calling convention for SYCL device code. | TBD | |
+| [9a282fb1d5d](https://github.com/intel/llvm/commit/9a282fb1d5d165735c1dd2b0e457d004ecbbd29d) | Podchishchaeva, Mariya | [SYCL] Added Implicit LValueToRValue cast to lambda () operator arguments | TBD | |
+| [f29e1cd65c2](https://github.com/intel/llvm/commit/f29e1cd65c27429deab78d9bd76e792ad89e6569) | Podchishchaeva, Mariya | [SYCL] Make SYCL device compiler less dependent on SYCL accessor class implementation. | TBD | |
+| [2f8d0801878](https://github.com/intel/llvm/commit/2f8d0801878db2a3db4e891b03a72036de85b449) | Podchishchaeva, Mariya | [SYCL] Emit SPIR-V specific OpenCL C++ metadata. | TBD | |
+| [fa1ff0a84a6](https://github.com/intel/llvm/commit/fa1ff0a84a6843341e7b53420d1f0bd71a1928cc) | Podchishchaeva, Mariya | [SYCL] Add SYCL device code attribute to clang. | In progress | https://reviews.llvm.org/D60455 |
+| [e8025185829](https://github.com/intel/llvm/commit/e8025185829718e840c8e06bc25e1d8c06ed5618) | Podchishchaeva, Mariya | [SPIR-V] Enable SPIR-V format emitter in clang. | TBD | |
+| [f1d20ee2094](https://github.com/intel/llvm/commit/f1d20ee209450aea8c0a382e8312ffa0932d7003) | Podchishchaeva, Mariya | [SYCL] Add SYCL kernel attribute to clang. | In progress | https://reviews.llvm.org/D60455 |
+| [120b4b509d7](https://github.com/intel/llvm/commit/120b4b509d758e27c17111eaa0398b4cecf7575a) | Podchishchaeva, Mariya |  [NFC][SYCL] Refactor kernel wrapper generation. | TBD | |
+| [d35c08f8c89](https://github.com/intel/llvm/commit/d35c08f8c8907a9f0243112215c39ebce2acd335) | Podchishchaeva, Mariya | [SYCL] Add C++ standard header wrappers for sycl device compilation. | TBD | |
+| [70774e80158](https://github.com/intel/llvm/commit/70774e8015800f04eeb09d23e59f47ae5743b50a) | Vladimir Lazarev | [SYCL] Disable dereferenceable attribute for SPIRV emitted from SYCL 1.2.1. | N/A | The bug which was work-arounded by this change has been fixed |
+| [94c1d5662cf](https://github.com/intel/llvm/commit/94c1d5662cf7d7ed1137c8d1567ffa43d7144c0c) | Podchishchaeva, Mariya | [SYCL] Don't add SYCL stream class to kernel arguments list. | TBD | |
+| [9e3fcc97fbb](https://github.com/intel/llvm/commit/9e3fcc97fbbc7dff14b9809db6c87864cfcc8f15) | Podchishchaeva, Mariya | [SYCL] Set address space to accessors-related kernel arguments in accordance with accessors targets. | TBD | |
+| [124a88ac597](https://github.com/intel/llvm/commit/124a88ac597b2a1151ec62b835c53e01bfa56b1f) | Podchishchaeva, Mariya | [SYCL] Mark functions that the kernels call with SYCL device attribute. | TBD | |
+| [2ad1d2018e7](https://github.com/intel/llvm/commit/2ad1d2018e73c4714bb8daa1a0d77598375035b2) | Podchishchaeva, Mariya | [SYCL] Add check that accessor class declared in cl::sycl namespace. | TBD | |
+| [b7a122b0c01](https://github.com/intel/llvm/commit/b7a122b0c017e38a41bf16d7edda9d1e5f8ab30c) | Semenov, Sergey | [SYCL] Remove struct and class keywords from kernel names | TBD | |
+| [bab1e6a6029](https://github.com/intel/llvm/commit/bab1e6a6029f73dadbe472c2fdd541a8508798c1) | Bader, Alexey | [NFC][SYCL] Minor refactoring/fixes. | TBD | |
+| [f037419866a](https://github.com/intel/llvm/commit/f037419866a39f4daca64455c21b4958a44ae16c) | Podchishchaeva, Mariya | [SYCL] Add initialization captured lambda variables of built-in types. | TBD | |
+| [a11308ac24c](https://github.com/intel/llvm/commit/a11308ac24c669e40af906ed2eafa98cb8e5f1e9) | Bobrovsky, Konstantin S | [SYCL] SYCL integration header emission by device compiler | TBD | |
+| [76bcf3cc531](https://github.com/intel/llvm/commit/76bcf3cc531db694c736a6d732f812b43044fb6c) | Toguchi, Michael D | [SYCL] Enable support for generating LLVM-BC with spir target | TBD | |
 | [f7d0f61098e](https://github.com/intel/llvm/commit/f7d0f61098e13826e4784e2291026351e7572b7d) | Vladimir Lazarev | [SYCL] add include/sycl_wrappers header search directory for sycl device target compilations | TBD | |
 | [5a3040d16fd](https://github.com/intel/llvm/commit/5a3040d16fd5f7df5c7de9a814f86fbf1a1144ef) | Vladimir Lazarev | [SYCL] Implement kernel name type to name mapping in the integration header | TBD | |
 | [effac359c41](https://github.com/intel/llvm/commit/effac359c41eec8607b50e75cd1c8464ccb2c79f) | Vladimir Lazarev | [SYCL] Update integration header format to match SYCL static library compilation flow. | TBD | |
@@ -68,7 +68,7 @@ To get a new entries for this tables, just update the date for `--before="09-Apr
 | [9be56d571e4](https://github.com/intel/llvm/commit/9be56d571e4f7bd4a2ea5fc4a379acd566c8de38) | Vladimir Lazarev | [SYCL] Add component name to install targets of offload tools. | TBD | |
 | [5c727bbaeeb](https://github.com/intel/llvm/commit/5c727bbaeeb1e8be918e1ecb8a977554d3de94fc) | Vladimir Lazarev | [SYCL] Fix double definition of default values for template parameters. | TBD | |
 | [ed3568d6aa3](https://github.com/intel/llvm/commit/ed3568d6aa39207d9fffc27a7b9a0a246589dc9b) | Vladimir Lazarev | [SYCL] Add support ahead of time compilation support via separate compilation | TBD | |
-| [8963347eae8](https://github.com/intel/llvm/commit/8963347eae874bd14bfded0f4408d33ffe20be25) | Vladimir Lazarev | [SYCL] Use mangled identifiers for SYCL kernel names | TBD | |
+| [8963347eae8](https://github.com/intel/llvm/commit/8963347eae874bd14bfded0f4408d33ffe20be25) | Maksimova, Viktoria | [SYCL] Use mangled identifiers for SYCL kernel names | TBD | |
 | [6adb425ca6c](https://github.com/intel/llvm/commit/6adb425ca6ca5b55ad096562bab845f7ba7c47e4) | Vladimir Lazarev | [SYCL] Temporarily XFAIL failing tests. | TBD | |
 | [a36d83abd47](https://github.com/intel/llvm/commit/a36d83abd47b00bccf2fb301a5dfbccd3e29eb00) | Vladimir Lazarev | [SYCL] Fixed issues found by static code analysis. | TBD | |
 | [4e38c234e30](https://github.com/intel/llvm/commit/4e38c234e305dd6dc4e5df9e7e6827dc14fdda91) | Ronan Keryell | [SYCL] Fix some typos | TBD | |
@@ -100,8 +100,8 @@ To get a new entries for this tables, just update the date for `--before="09-Apr
 | Commit hash | Author/Owner | Subject | Status | Comments |
 | ----------- | ------ | ------- | ------ | -------- |
 | [1e0b4966ba9](https://github.com/intel/llvm/commit/1e0b4966ba9a3a8d2dad5615c5baca8bf70e8284) | Vladimir Lazarev | Added documentation. | ✔️ | Added documentation is specific to GitHub project and not applicable for up-streaming to llvm.org. |
-| [79a49d63504](https://github.com/intel/llvm/commit/79a49d63504e5d1fc45de552414a7f4897548f69) | Vladimir Lazarev | [SYCL] Added SYCLDevice env to triple. | TBD | |
-| [65f8c243c48](https://github.com/intel/llvm/commit/65f8c243c48391b6e336dc2a4a9580343917cf0b) | Vladimir Lazarev | [SYCL] Add SYCL-specific address spaces fixer pass. | TBD | |
+| [79a49d63504](https://github.com/intel/llvm/commit/79a49d63504e5d1fc45de552414a7f4897548f69) | Podchishchaeva, Mariya | [SYCL] Added SYCLDevice env to triple. | TBD | |
+| [65f8c243c48](https://github.com/intel/llvm/commit/65f8c243c48391b6e336dc2a4a9580343917cf0b) | Add SYCL-specific address spaces fixer pass. | [SYCL] Add SYCL-specific address spaces fixer pass. | TBD | |
 | [e8025185829](https://github.com/intel/llvm/commit/e8025185829718e840c8e06bc25e1d8c06ed5618) | Vladimir Lazarev | [SPIR-V] Enable SPIR-V format emitter in clang. | TBD | |
 | [6509eb13a48](https://github.com/intel/llvm/commit/6509eb13a48795bb1315fe115639380838c8f823) | Vladimir Lazarev | [SYCL] Add initial drop for SYCL runtime. | TBD | |
 | [a36d83abd47](https://github.com/intel/llvm/commit/a36d83abd47b00bccf2fb301a5dfbccd3e29eb00) | Vladimir Lazarev | [SYCL] Fixed issues found by static code analysis. | TBD | |
