@@ -1,0 +1,7 @@
+- Opens
+- SYCL device code outlining attributes (https://reviews.llvm.org/D60455)
+  - Discuss blockers and next steps
+- C++ to SPIR-V translation (https://github.com/intel/llvm/pull/171)
+- Switch SPIR-V types to OpenCL types (https://github.com/intel/llvm/pull/167)
+- Lowering of lambda function object (i.e. "SYCL kernel function")
+  - Transforming SYCL classes with pointer type members to OpenCL kernel parameters
