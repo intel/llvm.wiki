@@ -99,7 +99,7 @@ To get a new entries for this tables, just update the date for `--before="09-Apr
 
 | Commit hash | Author/Owner | Subject | Status | Comments |
 | ----------- | ------ | ------- | ------ | -------- |
-| [1e0b4966ba9](https://github.com/intel/llvm/commit/1e0b4966ba9a3a8d2dad5615c5baca8bf70e8284) | Vladimir Lazarev | Added documentation. | ✔️ | Added documentation is specific to GitHub project and not applicable for up-streaming to llvm.org. |
+| [1e0b4966ba9](https://github.com/intel/llvm/commit/1e0b4966ba9a3a8d2dad5615c5baca8bf70e8284) | Vladimir Lazarev | Added documentation. | ❌ | Added documentation is specific to GitHub project and not applicable for up-streaming to llvm.org. |
 | [79a49d63504](https://github.com/intel/llvm/commit/79a49d63504e5d1fc45de552414a7f4897548f69) | Podchishchaeva, Mariya | [SYCL] Added SYCLDevice env to triple. | TBD | |
 | [65f8c243c48](https://github.com/intel/llvm/commit/65f8c243c48391b6e336dc2a4a9580343917cf0b) | Add SYCL-specific address spaces fixer pass. | [SYCL] Add SYCL-specific address spaces fixer pass. | ❌ | This patch is supposed to be replaced with  another solution |
 | [e8025185829](https://github.com/intel/llvm/commit/e8025185829718e840c8e06bc25e1d8c06ed5618) | Vladimir Lazarev | [SPIR-V] Enable SPIR-V format emitter in clang. | ❌ | This patch adds CMake configuration enabling LLVM-SPIRV-Translator project as "standard" LLVM project. Two line patch, which pending LLVM-SPIRV-Translator project to be added to LLVM monorepo. |
