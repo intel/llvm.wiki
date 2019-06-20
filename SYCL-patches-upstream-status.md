@@ -101,10 +101,10 @@ To get a new entries for this tables, just update the date for `--before="09-Apr
 | ----------- | ------ | ------- | ------ | -------- |
 | [1e0b4966ba9](https://github.com/intel/llvm/commit/1e0b4966ba9a3a8d2dad5615c5baca8bf70e8284) | Vladimir Lazarev | Added documentation. | ✔️ | Added documentation is specific to GitHub project and not applicable for up-streaming to llvm.org. |
 | [79a49d63504](https://github.com/intel/llvm/commit/79a49d63504e5d1fc45de552414a7f4897548f69) | Podchishchaeva, Mariya | [SYCL] Added SYCLDevice env to triple. | TBD | |
-| [65f8c243c48](https://github.com/intel/llvm/commit/65f8c243c48391b6e336dc2a4a9580343917cf0b) | Add SYCL-specific address spaces fixer pass. | [SYCL] Add SYCL-specific address spaces fixer pass. | TBD | |
+| [65f8c243c48](https://github.com/intel/llvm/commit/65f8c243c48391b6e336dc2a4a9580343917cf0b) | Add SYCL-specific address spaces fixer pass. | [SYCL] Add SYCL-specific address spaces fixer pass. | ❌ | This patch is supposed to be replaced with  another solution |
 | [e8025185829](https://github.com/intel/llvm/commit/e8025185829718e840c8e06bc25e1d8c06ed5618) | Vladimir Lazarev | [SPIR-V] Enable SPIR-V format emitter in clang. | TBD | |
 | [6509eb13a48](https://github.com/intel/llvm/commit/6509eb13a48795bb1315fe115639380838c8f823) | Vladimir Lazarev | [SYCL] Add initial drop for SYCL runtime. | TBD | |
 | [a36d83abd47](https://github.com/intel/llvm/commit/a36d83abd47b00bccf2fb301a5dfbccd3e29eb00) | Vladimir Lazarev | [SYCL] Fixed issues found by static code analysis. | TBD | |
-| [4e38c234e30](https://github.com/intel/llvm/commit/4e38c234e305dd6dc4e5df9e7e6827dc14fdda91) | Ronan Keryell | [SYCL] Fix some typos | TBD | |
-| [bae2b751d83](https://github.com/intel/llvm/commit/bae2b751d83aab3bc819796350fcc086c14ba92a) | Vladimir Lazarev | [SYCL] Change license to Apache 2.0 with LLVM exceptions. | TBD | |
+| [4e38c234e30](https://github.com/intel/llvm/commit/4e38c234e305dd6dc4e5df9e7e6827dc14fdda91) | Ronan Keryell | [SYCL] Fix some typos | ❌ | This patch contributes to LLVM, Clang and SYCL runtime projects. LLVM fixes are done in ASFixer pass, which is not going to be upstreamed. |
+| [bae2b751d83](https://github.com/intel/llvm/commit/bae2b751d83aab3bc819796350fcc086c14ba92a) | Vladimir Lazarev | [SYCL] Change license to Apache 2.0 with LLVM exceptions. | ❌ | Not for upstream |
 | [ced972ae161](https://github.com/intel/llvm/commit/ced972ae1619d38e588fbb8bc614d63ce4eef63c) | Andrew Savonichev | [SYCL] Fix ASFixer build with cmake -DBUILD_SHARED_LIBS=ON | TBD | |
