@@ -1,8 +1,11 @@
 ## Agenda
 - Opens
 - Development status update for the past month
+  - "__unique_stable_name" built-in. https://github.com/otcshare/llvm/commit/44d6030f2e96589d6f8a50a2af2fba5570626c1f
 - Update on patches "in review" in LLORG:
   - https://reviews.llvm.org/D60455 - device code outlining attributes
   - https://reviews.llvm.org/D63710 - enabling OpenCL sampler type in SYCL device compilation mode
 - Update on patches "in work": 
   - https://github.com/intel/llvm/pull/249 - lowering "operator()" of SYCL kernel type to OpenCL kernel
+- Updates on issues:
+  - https://github.com/intel/llvm/issues/186 - ICE when using libcxx.
