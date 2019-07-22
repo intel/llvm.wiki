@@ -2,10 +2,10 @@
 - Opens
 - Create a continuous integration framework (https://github.com/triSYCL/sycl/issues/53).
 - Development update for past two weeks: 
-  - USM feature is almost done
-  - Driver improvements: new options to simplify AOT compilation.
-  - Sync with the latest LLVM + automatic merge.
+  - USM feature is committed
   - Compilation with libcxx.
   - Images and hierarchical parallelism in progress.
   - New extension documentation for function pointers support in review: https://github.com/intel/llvm/pull/353
   - Windows support update.
+  - Driver improvements: new options to simplify AOT compilation.
+  - Sync with the latest LLVM + automatic merge.
