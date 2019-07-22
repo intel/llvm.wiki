@@ -1,7 +1,7 @@
 ## Agenda
 - Opens
 - Development status update for the past month
-  - "__unique_stable_name" built-in. https://github.com/otcshare/llvm/commit/44d6030f2e96589d6f8a50a2af2fba5570626c1f
+  - "__unique_stable_name" built-in. https://github.com/intel/llvm/pull/250
   - Summary of changes for the [last month](https://github.com/intel/llvm/blob/33de26a96da517389d5df0eb6fdfc9fe4db19a7a/sycl/ReleaseNotes.md)
 - Update on patches "in review" in LLORG:
   - https://reviews.llvm.org/D60455 - device code outlining attributes
