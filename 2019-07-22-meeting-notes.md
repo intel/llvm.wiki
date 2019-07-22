@@ -1,5 +1,11 @@
 ## Agenda
 - Opens
 - Create a continuous integration framework (https://github.com/triSYCL/sycl/issues/53).
-- Windows support update
-  - Build passes. LIT tests - WIP. Will be added to CI soon.
+- Development update: 
+  - USM feature is almost done
+  - Driver improvements: new options to simplify AOT compilation.
+  - Sync with the latest LLVM + automatic merge.
+  - Compilation with libcxx.
+  - Images and hierarchical parallelism in progress.
+  - New extension documentation for function pointers support in review: https://github.com/intel/llvm/pull/353
+  - Windows support update.
