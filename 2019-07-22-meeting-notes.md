@@ -1,7 +1,7 @@
 ## Agenda
 - Opens
 - Create a continuous integration framework (https://github.com/triSYCL/sycl/issues/53).
-- Development update: 
+- Development update for past two weeks: 
   - USM feature is almost done
   - Driver improvements: new options to simplify AOT compilation.
   - Sync with the latest LLVM + automatic merge.
