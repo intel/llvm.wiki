@@ -9,4 +9,5 @@
 1. [2019-06-10 meeting notes](2019-06-10-meeting-notes)
 1. [2019-06-24 meeting notes](2019-06-24-meeting-notes)
 1. [2019-07-08 meeting notes](2019-07-08-meeting-notes)
-1. [2019-07-22 agenda](2019-07-22-meeting-notes)
+1. [2019-07-22 meeting notes](2019-07-22-meeting-notes)
+1. [2019-08-05 agenda](2019-08-05-meeting-notes)
