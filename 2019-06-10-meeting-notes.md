@@ -8,7 +8,7 @@
 
 ## Meeting notes
 
-**Participants**: Mariya Podchishchaeva(Intel), Alexey Bader(Intel), Mike Kinsner(Intel), Oleg Maslov(Intel), Ronan Keryell(Xilinx), Hal Finkel(ANL), Andrew Gozillon, Victor Lomuller(CP), Kevin (ARM)
+**Participants**: Mariya Podchishchaeva(Intel), Alexey Bader(Intel), Mike Kinsner(Intel), Oleg Maslov(Intel), Ronan Keryell(Xilinx), Hal Finkel(ANL), Andrew Gozillon(Xilinx), Victor Lomuller(CP), Kevin Petit(ARM)
 
 ### Opens
 
