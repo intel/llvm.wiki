@@ -12,7 +12,7 @@
 
 ## Meeting notes
 
-**Participants**: Alexey Bader(Intel), Mike Kinsner(Intel), James Brodman(Intel), Ronan Keryell(Xilinx), Andrew Gozillon(Xilinx), Victor Lomuller(CP), ... (I think I didn't capture a couple of people)
+**Participants**: Alexey Bader(Intel), Mike Kinsner(Intel), James Brodman(Intel), Ronan Keryell(Xilinx), Andrew Gozillon(Xilinx), Victor Lomuller(Codeplay), ... (I think I didn't capture a couple of people)
 
 ### Opens
 
@@ -36,7 +36,7 @@ James: Generality could be good, but we need to avoid making it CUDA topic.
 
 Alexey: Who should send a proposal?
 
-Ronan: Intel should push as it drives the upstreaming effort. BOF/panel participants include multiple companies: Intel, Xilinx, CP, ANL, RedHat?.
+Ronan: Intel should push as it drives the upstreaming effort. BOF/panel participants include multiple companies: Intel, Xilinx, Codeplay, ANL, RedHat?.
 
 ### LIT tests failures on Xilinx
 
