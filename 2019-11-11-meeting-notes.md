@@ -24,7 +24,7 @@ No.
 - Use `__has_extension` to detect if extension is supported in the source code.
 - Hal general I'm okay to enable some extensions by default.
 - **Compatibility**: Hal, for GCC compatibility we have different names - C++99 + GNU99. 
-- The same way we might have driver options compatibility with ComputeC++ driver.
+- The same way we might have driver options compatibility with `compute++` driver.
 - Should be aligned with the clang convention to avoid user's hassle with two sets of flags.
 
 ## "October" release
