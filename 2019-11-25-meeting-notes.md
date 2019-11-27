@@ -7,7 +7,7 @@
 - Using Discord/Disclosure for SYCL upstreaming related discussions?
 
 # Meeting notes
-Participants: Alexey Bader (Intel), Mariya P (Intel), Nevin Liber (ANL), Victor Lomuller (Codeplay), Andrew Gozillon, Ronan Keryell (Xilinx), 
+Participants: Alexey Bader (Intel), Mariya Podchishchaeva (Intel), Nevin Liber (ANL), Hal Finkel (ANL), Victor Lomuller (Codeplay), Andrew Gozillon, Ronan Keryell (Xilinx), 
 
 ## Opens
 No.
