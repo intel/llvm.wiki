@@ -10,7 +10,10 @@
 Participants: Alexey Bader (Intel), Mariya Podchishchaeva (Intel), Nevin Liber (ANL), Hal Finkel (ANL), Victor Lomuller (Codeplay), Andrew Gozillon, Ronan Keryell (Xilinx), 
 
 ## Opens
-No.
+- **Ronan**: Are links to the PDF version of oneAPI presentations from Super Computing 2019 publicly available?
+- **Alexey**: I'll ask and add them to the meeting notes. 
+  - Raja Koduri keynote slides https://s21.q4cdn.com/600692695/files/doc_presentations/2019/11/DEVCON-2019_16x9_v13_FINAL.pdf.
+  - Slides presented by James and Michael are not publicly available. James is okay to share his slides.
 
 ## https://reviews.llvm.org/D60455 updates
 Applied all the comments from Aaron and waiting for approval. There is one question to https://reviews.llvm.org/p/arphaman/ about clang/test/Misc/pragma-attribute-supported-attributes-list.test.
@@ -28,8 +31,3 @@ Applied all the comments from Aaron and waiting for approval. There is one quest
 - **Alexey**: Whether it's useful to post SYCL working group meeting notes to the mailing list?
 - **Hal**: yes.
 - **Hal**: LLVM foundation working on infrastructure for supporting working groups: e.g. working group meetings calendar.
-
-
-**Ronan**: Are links to the PDF version of oneAPI presentations from Super Computing 2019 publicly available?
-
-**Alexey**: I'll ask and add them to the meeting notes. Raja Koduri keynote slides https://s21.q4cdn.com/600692695/files/doc_presentations/2019/11/DEVCON-2019_16x9_v13_FINAL.pdf.
