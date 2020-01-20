@@ -1,6 +1,6 @@
 ## Meeting notes
 
-1. [2020-01-27 agenda](2020-01-27-meeting-notes)
+1. [2020-01-27 sync](2020-01-27-sync)
 1. [2019-12-23 meeting notes](2019-12-23-meeting-notes)
 1. [2019-12-09 meeting notes](2019-12-09-meeting-notes)
 1. [2019-11-25 meeting notes](2019-11-25-meeting-notes)
