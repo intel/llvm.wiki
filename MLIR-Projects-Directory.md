@@ -4,6 +4,14 @@ If your project isn't listed here, please add them directly or ask someone in th
 
 > _Note: The formatting on this page is experimental. Feel free to play with it until we find a more efficient way of representing all projects._
 
+## Table Of Contents
+
+1. [IMEX](#IMEX)
+2. [TPP MLIR](#TPP-MLIR)
+3. [Region Op](#region-op)
+
+## Projects
+
 ### IMEX
 
 | Name | IMEX |
