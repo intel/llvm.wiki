@@ -7,8 +7,9 @@ If your project isn't listed here, please add them directly or ask someone in th
 ## Table Of Contents
 
 1. [IMEX](#IMEX)
-2. [Region Op](#region-op)
-3. [TPP MLIR](#TPP-MLIR)
+1. [Region Op](#region-op)
+1. [SYCL MLIR](#SYCL-MLIR)
+1. [TPP MLIR](#TPP-MLIR)
 
 
 ## Projects
@@ -20,6 +21,14 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Repo | https://github.com/intel/mlir-extensions |
 | Blurb | Intel® Extension for MLIR. A staging ground for MLIR dialects and tools for Intel devices using the MLIR toolchain. |
 | Main Contact | https://github.com/Jianhui-Li |
+
+### SYCL MLIR
+
+| Name | sycl-mlir |
+| ---- | -------- |
+| Repo | https://github.com/intel/llvm/tree/sycl-mlir |
+| Blurb |  |
+| Main Contact |  https://github.com/etiotto, https://github.com/whitneywhtsang |
 
 ### Region Op
 
