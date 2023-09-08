@@ -18,7 +18,7 @@ If your project isn't listed here, please add them directly or ask someone in th
 | ---- | -------- |
 | Repo | https://github.com/intel/mlir-extensions |
 | Blurb | Intel® Extension for MLIR. A staging ground for MLIR dialects and tools for Intel devices using the MLIR toolchain. |
-| Main Contact | https://github.com/Hardcode84 |
+| Main Contact | https://github.com/Jianhui-Li |
 
 ### Region Op
 
