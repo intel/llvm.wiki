@@ -30,13 +30,13 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Blurb | Prototyping a region operation to group code by device and/or memory configuration |
 | Main Contact |  https://github.com/Hardcode84, https://github.com/rengolin |
 
-### SYCL MLIR
+### SYCL-MLIR
 
-| Name | sycl-mlir |
+| Name | SYCL-MLIR |
 | ---- | -------- |
 | Repo | https://github.com/intel/llvm/tree/sycl-mlir |
-| Blurb |  |
-| Main Contact |  https://github.com/etiotto, https://github.com/whitneywhtsang |
+| Blurb | An MLIR based optimizing compiler for the SYCL programming language. |
+| Main Contact | https://github.com/etiotto, https://github.com/whitneywhtsang  |
 
 ### TPP MLIR
 
