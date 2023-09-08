@@ -4,11 +4,15 @@ If your project isn't listed here, please add them directly or ask someone in th
 
 > _Note: The formatting on this page is experimental. Feel free to play with it until we find a more efficient way of representing all projects._
 
+### IMEX
+
 | Name | IMEX |
 | ---- | -------- |
 | Repo | https://github.com/intel/mlir-extensions |
 | Blurb | Intel® Extension for MLIR. A staging ground for MLIR dialects and tools for Intel devices using the MLIR toolchain. |
 | Main Contact | https://github.com/Hardcode84 |
+
+### TPP MLIR
 
 | Name | TPP MLIR |
 | ---- | -------- |
@@ -17,6 +21,8 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Main Contact | https://github.com/rengolin |
 | Description | This is an experiment in using MLIR to automatically select the best [Tensor Processing Primitives](https://arxiv.org/abs/2104.05755) for linear algebra. |
 | Collaborates with | IMEX, OpenXLA/IREE, region-op |
+
+### Region Op
 
 | Name | region-op |
 | ---- | -------- |
