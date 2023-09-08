@@ -22,14 +22,6 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Blurb | Intel® Extension for MLIR. A staging ground for MLIR dialects and tools for Intel devices using the MLIR toolchain. |
 | Main Contact | https://github.com/Jianhui-Li |
 
-### SYCL MLIR
-
-| Name | sycl-mlir |
-| ---- | -------- |
-| Repo | https://github.com/intel/llvm/tree/sycl-mlir |
-| Blurb |  |
-| Main Contact |  https://github.com/etiotto, https://github.com/whitneywhtsang |
-
 ### Region Op
 
 | Name | region-op |
@@ -37,6 +29,14 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Repo | https://github.com/intel/llvm/tree/region-op |
 | Blurb | Prototyping a region operation to group code by device and/or memory configuration |
 | Main Contact |  https://github.com/Hardcode84, https://github.com/rengolin |
+
+### SYCL MLIR
+
+| Name | sycl-mlir |
+| ---- | -------- |
+| Repo | https://github.com/intel/llvm/tree/sycl-mlir |
+| Blurb |  |
+| Main Contact |  https://github.com/etiotto, https://github.com/whitneywhtsang |
 
 ### TPP MLIR
 
@@ -47,6 +47,3 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Main Contact | https://github.com/rengolin |
 | Description | This is an experiment in using MLIR to automatically select the best [Tensor Processing Primitives](https://arxiv.org/abs/2104.05755) for linear algebra. |
 | Collaborates with | IMEX, OpenXLA/IREE, region-op |
-
-
-
