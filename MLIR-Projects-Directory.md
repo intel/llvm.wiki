@@ -2,6 +2,8 @@ This page aims to list all public MLIR projects at Intel, in this repository, se
 
 If your project isn't listed here, please add them directly or ask someone in the repo to add them for you.
 
+> _Note: The formatting on this page is experimental. Feel free to play with it until we find a more efficient way of representing all projects._
+
 | Name | IMEX |
 | ---- | -------- |
 | Repo | https://github.com/intel/mlir-extensions |
