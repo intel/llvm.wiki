@@ -7,8 +7,9 @@ If your project isn't listed here, please add them directly or ask someone in th
 ## Table Of Contents
 
 1. [IMEX](#IMEX)
-2. [TPP MLIR](#TPP-MLIR)
-3. [Region Op](#region-op)
+2. [Region Op](#region-op)
+3. [TPP MLIR](#TPP-MLIR)
+
 
 ## Projects
 
