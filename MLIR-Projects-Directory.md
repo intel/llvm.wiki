@@ -12,6 +12,14 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Blurb | Intel® Extension for MLIR. A staging ground for MLIR dialects and tools for Intel devices using the MLIR toolchain. |
 | Main Contact | https://github.com/Hardcode84 |
 
+### Region Op
+
+| Name | region-op |
+| ---- | -------- |
+| Repo | https://github.com/intel/llvm/tree/region-op |
+| Blurb | Prototyping a region operation to group code by device and/or memory configuration |
+| Main Contact |  https://github.com/Hardcode84, https://github.com/rengolin |
+
 ### TPP MLIR
 
 | Name | TPP MLIR |
@@ -22,11 +30,5 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Description | This is an experiment in using MLIR to automatically select the best [Tensor Processing Primitives](https://arxiv.org/abs/2104.05755) for linear algebra. |
 | Collaborates with | IMEX, OpenXLA/IREE, region-op |
 
-### Region Op
 
-| Name | region-op |
-| ---- | -------- |
-| Repo | https://github.com/intel/llvm/tree/region-op |
-| Blurb | Prototyping a region operation to group code by device and/or memory configuration |
-| Main Contact |  https://github.com/Hardcode84, https://github.com/rengolin |
 
