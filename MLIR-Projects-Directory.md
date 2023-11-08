@@ -10,7 +10,7 @@ If your project isn't listed here, please add them directly or ask someone in th
 1. [Region Op](#region-op)
 1. [SYCL MLIR](#SYCL-MLIR)
 1. [TPP MLIR](#TPP-MLIR)
-
+1. [GENX](#GENX)
 
 ## Projects
 
@@ -47,3 +47,12 @@ If your project isn't listed here, please add them directly or ask someone in th
 | Main Contact | https://github.com/rengolin |
 | Description | This is an experiment in using MLIR to automatically select the best [Tensor Processing Primitives](https://arxiv.org/abs/2104.05755) for linear algebra. |
 | Collaborates with | IMEX, OpenXLA/IREE, region-op |
+
+### GENX
+
+| Name | GENX |
+| ---- | -------- |
+| Repo | https://github.com/intel/llvm/tree/genx |
+| Blurb | GENX Dialect in MLIR (extends LLVM IR for Intel GPUs) |
+| Main Contact | https://github.com/etiotto |
+| Description | The GENX dialect is the counterpart of the NVVM/ROCDL MLIR dialects. This dialect extends the LLVM IR dialect with operations specific to Intel GPUs |
